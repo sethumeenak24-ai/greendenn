@@ -1,0 +1,109 @@
+:root {
+  --maroon: #800020;
+  --deep-maroon: #5c0018;
+  --beige: #f5f0e1;
+  --soft-beige: #e9dfc5;
+  --rose-accent: #b76e79;
+  --text-maroon: #4a1f27;
+}
+
+body {
+  background: var(--beige);
+  color: var(--text-maroon);
+}
+
+nav,
+footer {
+  background: var(--maroon) !important;
+  color: var(--beige);
+}
+
+nav a,
+footer p,
+footer h1 {
+  color: var(--beige) !important;
+}
+
+nav a:hover {
+  color: var(--soft-beige) !important;
+}
+
+main,
+section {
+  background-color: var(--beige);
+}
+
+section.bg-white,
+section.dark\:bg-gray-900,
+.bg-white {
+  background-color: var(--beige) !important;
+}
+
+section.bg-green-100,
+.bg-green-100 {
+  background-color: var(--maroon) !important;
+  color: var(--beige);
+}
+
+.bg-green-900 {
+  background: var(--deep-maroon) !important;
+  color: var(--beige);
+}
+
+.text-green-800,
+.text-green-700,
+.text-gray-900,
+.text-gray-700,
+.text-gray-600,
+.text-gray-500,
+.dark\:text-white,
+.dark\:text-gray-300,
+.dark\:text-gray-400 {
+  color: var(--text-maroon) !important;
+}
+
+.text-yellow-300 {
+  color: var(--rose-accent) !important;
+}
+
+button,
+.bg-black {
+  background: var(--maroon) !important;
+  color: var(--beige) !important;
+  border-color: var(--maroon) !important;
+}
+
+.border-black,
+.border-gray-300,
+.border-gray-400 {
+  border-color: var(--maroon) !important;
+}
+
+input,
+textarea,
+.bg-gray-50,
+.bg-gray-100 {
+  background: #fffaf3 !important;
+  color: var(--text-maroon) !important;
+  border-color: #c7b58a !important;
+}
+
+input:focus,
+textarea:focus {
+  border-color: var(--maroon) !important;
+  box-shadow: 0 0 0 2px rgba(128, 0, 32, 0.2) !important;
+  outline: none;
+}
+
+.product-image-frame,
+.border {
+  background: var(--soft-beige);
+  border-radius: 8px;
+}
+
+.product-card {
+  padding: 10px;
+  border: 1px solid #a9c96a;
+  border-radius: 10px;
+  background: var(--soft-beige);
+}
